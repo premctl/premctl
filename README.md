@@ -3,7 +3,7 @@
 👀 I'm interested in platform engineering, Kubernetes, service mesh and the MCP/agent tooling ecosystem<br>
 🔭 Currently building cloud platform infrastructure at [Roku](https://www.roku.com) — multi-cluster Kubernetes, Istio, identity and developer tooling<br>
 🌱 Lately: Model Context Protocol servers/gateways, and agent harnesses that do real infra work<br>
-⚡ Fun fact: most of my best debugging happens in a `config_dump`.
+⚡ Fun fact: I write more tools for agents than for people these days.
 
 # 💻 Tech Stack:
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
